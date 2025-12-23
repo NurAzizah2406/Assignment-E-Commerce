@@ -1,0 +1,64 @@
+.ui-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    border-radius: var(--ui-radius-sm);
+    line-height: 1;
+}
+
+.ui-badge--sm {
+    padding: 0.2rem 0.4rem;
+    font-size: 0.7rem;
+}
+
+.ui-badge--md {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.875rem;
+}
+
+/* Variants */
+.ui-badge--primary {
+    background: var(--color-primary);
+    color: white;
+}
+
+.ui-badge--success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.ui-badge--warning {
+    background: #fef9c3;
+    color: #854d0e;
+}
+
+.ui-badge--danger {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.ui-badge--neutral {
+    background: var(--color-gray-200);
+    color: var(--color-gray-800);
+}
+
+/* Rank Special */
+.ui-badge--rank {
+    border-radius: var(--ui-radius-full);
+}
+
+.rank-1 {
+    background: #fbbf24;
+    color: #78350f;
+}
+
+.rank-2 {
+    background: #94a3b8;
+    color: #1e293b;
+}
+
+.rank-3 {
+    background: #b45309;
+    color: #fff;
+}

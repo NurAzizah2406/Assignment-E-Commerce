@@ -1,0 +1,186 @@
+/* ProductFilter.css */
+
+.product-filter {
+    background: var(--color-surface);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--color-border-light);
+    padding: var(--space-4);
+    height: fit-content;
+}
+
+.filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-4);
+}
+
+.filter-header h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-bold);
+}
+
+.close-filter {
+    color: var(--color-text-secondary);
+}
+
+.filter-divider {
+    border: none;
+    border-top: 1px solid var(--color-border-light);
+    margin-block: var(--space-4);
+}
+
+/* Filter Sections */
+.filter-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding-block: var(--space-2);
+    font-size: var(--text-sm);
+    font-weight: var(--font-semibold);
+    color: var(--color-text);
+    text-align: left;
+}
+
+.filter-options {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    margin-top: var(--space-2);
+}
+
+/* Checkbox Label */
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    cursor: pointer;
+    user-select: none;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--color-primary-500);
+}
+
+.checkbox-text {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    flex: 1;
+}
+
+.checkbox-label:hover .checkbox-text {
+    color: var(--color-text);
+}
+
+.checkbox-count {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+}
+
+/* Price Inputs */
+.price-inputs {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-top: var(--space-2);
+}
+
+.price-input-group {
+    position: relative;
+    flex: 1;
+}
+
+.currency-symbol {
+    position: absolute;
+    left: var(--space-3);
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+}
+
+.price-input-group input {
+    width: 100%;
+    padding: var(--space-2) var(--space-2) var(--space-2) var(--space-8);
+    font-size: var(--text-xs);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.price-separator {
+    color: var(--color-text-muted);
+}
+
+/* Rating Options */
+.rating-option {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2);
+    border-radius: var(--radius-md);
+    transition: background var(--transition-fast);
+    width: 100%;
+}
+
+.rating-option:hover {
+    background: var(--color-gray-50);
+}
+
+.rating-option.active {
+    background: var(--color-primary-50);
+}
+
+.rating-stars {
+    display: flex;
+    gap: 2px;
+}
+
+.rating-option span {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+}
+
+/* Mobile Styles */
+@media (max-width: 1023px) {
+    .product-filter {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 300px;
+        z-index: var(--z-modal);
+        background: var(--color-bg);
+        transform: translateX(-100%);
+        transition: transform var(--transition-normal);
+        overflow-y: auto;
+        border-radius: 0;
+        border: none;
+        box-shadow: none;
+    }
+
+    .product-filter.open {
+        transform: translateX(0);
+        box-shadow: var(--shadow-xl);
+    }
+
+    .filter-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: var(--z-modal-backdrop);
+        animation: fadeIn var(--transition-fast);
+    }
+
+    .filter-footer {
+        position: sticky;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: var(--space-4);
+        background: var(--color-bg);
+        border-top: 1px solid var(--color-border-light);
+    }
+}

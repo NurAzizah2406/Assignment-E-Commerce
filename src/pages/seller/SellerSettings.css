@@ -1,0 +1,112 @@
+.seller-settings {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.settings-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.settings-grid {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: var(--space-6);
+}
+
+.settings-main.card {
+    background: white;
+    padding: var(--space-8);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--color-border-light);
+}
+
+.settings-section h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-bold);
+    margin-bottom: var(--space-6);
+    color: var(--color-text);
+}
+
+.divider {
+    height: 1px;
+    background: var(--color-border-light);
+    margin-block: var(--space-8);
+}
+
+.settings-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.brand-card {
+    background: white;
+    padding: var(--space-6);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--color-border-light);
+    text-align: center;
+}
+
+.brand-card h3 {
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-4);
+}
+
+.logo-upload {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-4);
+    margin-bottom: var(--space-4);
+}
+
+.current-logo {
+    width: 100px;
+    height: 100px;
+    background: var(--color-primary-50);
+    color: var(--color-primary-600);
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed var(--color-primary-300);
+}
+
+.hint {
+    font-size: 11px;
+    color: var(--color-text-muted);
+}
+
+.info-card {
+    background: var(--color-gray-50);
+    padding: var(--space-4);
+    border-radius: var(--radius-lg);
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    color: var(--color-text-secondary);
+}
+
+.info-item .label {
+    font-size: 10px;
+    color: var(--color-text-muted);
+}
+
+.info-item .value {
+    font-size: 12px;
+    font-weight: var(--font-bold);
+}
+
+@media (max-width: 1024px) {
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,40 @@
+.sort-dropdown {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.sort-dropdown label {
+    font-size: 0.9rem;
+    color: #64748b;
+    display: none;
+    /* Hidden on small screens or by default design choice */
+}
+
+@media (min-width: 768px) {
+    .sort-dropdown label {
+        display: block;
+    }
+}
+
+.sort-select {
+    appearance: none;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 0.5rem 2rem 0.5rem 1rem;
+    font-size: 0.9rem;
+    color: #1e293b;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right 0.5rem center;
+    background-repeat: no-repeat;
+    background-size: 1.5em 1.5em;
+    min-width: 160px;
+}
+
+.sort-select:focus {
+    outline: none;
+    border-color: #2563eb;
+    ring: 2px solid #2563eb33;
+}

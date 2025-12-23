@@ -1,0 +1,81 @@
+.order-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: var(--ui-space-4) 0;
+}
+
+.timeline-step {
+    display: flex;
+    gap: var(--ui-space-6);
+    min-height: 80px;
+}
+
+.timeline-marker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 24px;
+}
+
+.marker-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: var(--color-gray-100);
+    color: var(--color-gray-400);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    transition: var(--ui-transition);
+}
+
+.marker-line {
+    flex: 1;
+    width: 2px;
+    background-color: var(--color-gray-200);
+    margin-top: -4px;
+}
+
+.timeline-content {
+    padding-bottom: var(--ui-space-8);
+}
+
+.step-status {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-gray-500);
+    text-transform: capitalize;
+}
+
+.step-date {
+    margin: 4px 0 0;
+    font-size: 0.875rem;
+    color: var(--color-gray-400);
+}
+
+/* Completed & Active States */
+.timeline-step.completed .marker-icon {
+    background-color: var(--color-success);
+    color: white;
+}
+
+.timeline-step.completed .marker-line {
+    background-color: var(--color-success);
+}
+
+.timeline-step.completed .step-status {
+    color: var(--color-gray-900);
+}
+
+.timeline-step.active .marker-icon {
+    background-color: var(--color-primary);
+    color: white;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2);
+}
+
+.timeline-step.active .step-status {
+    color: var(--color-primary);
+}

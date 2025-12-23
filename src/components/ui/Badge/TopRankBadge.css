@@ -1,0 +1,27 @@
+.top-rank-badge {
+    display: flex;
+    align-items: center;
+    gap: var(--ui-space-1);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--ui-radius-full);
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: white;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    text-transform: uppercase;
+}
+
+.top-rank-badge.rank-1 {
+    background: linear-gradient(45deg, #facc15, #eab308);
+    border: 1px solid #ca8a04;
+}
+
+.top-rank-badge.rank-2 {
+    background: linear-gradient(45deg, #94a3b8, #64748b);
+    border: 1px solid #475569;
+}
+
+.top-rank-badge.rank-3 {
+    background: linear-gradient(45deg, #b45309, #92400e);
+    border: 1px solid #78350f;
+}

@@ -1,0 +1,79 @@
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--ui-space-6);
+}
+
+.auth-password-group {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-password-group a {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 0.75rem;
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.btn-toggle-password {
+    position: absolute;
+    right: var(--ui-space-3);
+    top: 2.25rem;
+    /* Adjust based on input height/label */
+    color: var(--color-gray-400);
+    z-index: 2;
+    padding: var(--ui-space-1);
+    display: flex;
+    align-items: center;
+}
+
+.auth-alt-choice {
+    text-align: center;
+    position: relative;
+    margin: var(--ui-space-4) 0;
+}
+
+.auth-alt-choice::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: var(--color-gray-200);
+}
+
+.auth-alt-choice span {
+    position: relative;
+    background-color: white;
+    padding: 0 var(--ui-space-4);
+    font-size: 0.75rem;
+    color: var(--color-gray-400);
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.social-auth-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--ui-space-4);
+}
+
+.auth-redirect-text {
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--color-secondary);
+}
+
+.auth-redirect-text a {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+.w-full {
+    width: 100%;
+}

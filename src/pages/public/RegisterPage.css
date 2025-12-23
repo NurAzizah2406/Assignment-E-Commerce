@@ -1,0 +1,37 @@
+@import './LoginPage.css';
+
+.auth-terms-acceptance {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: var(--ui-space-2);
+    cursor: pointer;
+}
+
+.checkbox-label {
+    font-size: 0.875rem;
+    color: var(--color-secondary);
+}
+
+.checkbox-label a {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.security-guarantee {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--ui-space-2);
+    font-size: 0.75rem;
+    color: var(--color-gray-400);
+    margin-top: var(--ui-space-4);
+}
+
+.security-guarantee svg {
+    color: var(--color-success);
+}
